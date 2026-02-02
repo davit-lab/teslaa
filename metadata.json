@@ -1,0 +1,8 @@
+{
+  "name": "CodeZero AI - Professional Georgian Intel",
+  "description": "Enterprise-grade Georgian AI interface built for high-scale information synthesis and technical excellence.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
